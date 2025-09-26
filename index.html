@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniPlace - Campus Internship Portal</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- This is the navigation bar that appears on every page -->
+    <nav class="navigation-bar">
+        <div class="nav-container">
+            <!-- Website logo text -->
+            <div class="logo-text">UniPlace</div>
+            <!-- Navigation menu buttons -->
+            <div class="menu-buttons">
+                <button class="nav-button">Home</button>
+                <button class="nav-button">About</button>
+                <button class="nav-button">Contact</button>
+                <button class="login-button" onclick="showLoginForm()">Login</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- This is the main homepage content -->
+    <section class="homepage-content">
+        <!-- Hero section moved up -->
+        <div class="hero-section">
+            <h1 class="main-heading">Welcome to UniPlace</h1>
+            <p class="main-text">Your one-stop solution for campus internships and placements</p>
+            <p class="sub-text">Connect students, mentors, and placement cells in one platform</p>
+            <button class="get-started-btn" onclick="showLoginForm()">Get Started</button>
+        </div>
+
+        <!-- Key Features section added -->
+        <div class="key-features-section">
+            <h2 class="features-title">Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <span class="feature-icon">🎯</span>
+                    <h3 class="feature-title">Smart Job Matching</h3>
+                    <p class="feature-description">AI-powered recommendations match students with internships based on their skills and preferences automatically.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">📱</span>
+                    <h3 class="feature-title">One-Click Applications</h3>
+                    <p class="feature-description">Apply for internships instantly with pre-filled profiles. No more repetitive form filling or paperwork.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">⚡</span>
+                    <h3 class="feature-title">Real-Time Tracking</h3>
+                    <p class="feature-description">Track application status live. Students and mentors get instant updates on approvals and rejections.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">✅</span>
+                    <h3 class="feature-title">Digital Approvals</h3>
+                    <p class="feature-description">Paperless mentor approval workflow with automated notifications and context-aware decision making.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">👤</span>
+                    <h3 class="feature-title">Single Digital Profile</h3>
+                    <p class="feature-description">Maintain one comprehensive profile with resume, skills, and certificates. Update once per semester.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">📊</span>
+                    <h3 class="feature-title">Analytics Dashboard</h3>
+                    <p class="feature-description">Real-time insights for placement cells showing placement rates, application trends, and student progress.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div id="login-modal" class="modal-background" style="display: none;">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h2>Login to UniPlace</h2>
+                <button class="close-btn" onclick="hideLoginForm()">&times;</button>
+            </div>
+            <div class="modal-content">
+                <form class="login-form" onsubmit="handleLogin(event)">
+                    <div class="input-group">
+                        <label class="input-label">Email Address</label>
+                        <input type="email" class="input-field" id="email-input" required>
+                    </div>
+                    <div class="input-group">
+                        <label class="input-label">Password</label>
+                        <input type="password" class="input-field" id="password-input" required>
+                    </div>
+                    <div class="input-group">
+                        <label class="input-label">Select Your Role</label>
+                        <select class="input-field" id="role-select" required>
+                            <option value="">Choose your role</option>
+                            <option value="student">Student</option>
+                            <option value="mentor">Mentor</option>
+                            <option value="placement">Placement Cell</option>
+                            <option value="admin">Admin</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="submit-btn">Login</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

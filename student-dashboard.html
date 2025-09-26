@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - UniPlace</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation bar -->
+    <nav class="navigation-bar">
+        <div class="nav-container">
+            <div class="logo-text">UniPlace</div>
+            <div class="menu-buttons">
+                <button class="nav-button" onclick="goToHome()">Home</button>
+                <button class="nav-button">Profile</button>
+                <button class="nav-button">Applications</button>
+                <button class="logout-btn" onclick="goToHome()">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Student dashboard main content -->
+    <section class="dashboard-content">
+        <div class="dashboard-container">
+            <!-- Welcome message for student -->
+            <div class="welcome-section">
+                <h1 class="dashboard-title">Welcome, Student!</h1>
+                <p class="dashboard-subtitle">Find and apply for internships that match your skills</p>
+            </div>
+
+            <!-- Available internships section -->
+            <div class="feature-section">
+                <h2 class="section-title">Available Internships</h2>
+                <div class="cards-container">
+                    <!-- Internship card 1 -->
+                    <div class="internship-card">
+                        <h3 class="card-title">Software Developer Intern</h3>
+                        <p class="card-company">Tech Solutions Ltd</p>
+                        <p class="card-details">Duration: 3 months | Stipend: ₹15,000/month</p>
+                        <p class="card-skills">Skills: Java, Spring Boot, MySQL</p>
+                        <button class="apply-btn" onclick="applyForInternship()">Apply Now</button>
+                    </div>
+                    <!-- Internship card 2 -->
+                    <div class="internship-card">
+                        <h3 class="card-title">Data Analyst Intern</h3>
+                        <p class="card-company">Analytics Pro</p>
+                        <p class="card-details">Duration: 6 months | Stipend: ₹12,000/month</p>
+                        <p class="card-skills">Skills: Python, SQL, Excel</p>
+                        <button class="apply-btn" onclick="applyForInternship()">Apply Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- My applications section -->
+            <div class="feature-section">
+                <h2 class="section-title">My Applications</h2>
+                <div class="application-list">
+                    <!-- Application item 1 -->
+                    <div class="application-item">
+                        <div class="application-info">
+                            <h4>Data Analyst Intern - Analytics Pro</h4>
+                            <p>Applied on: September 18, 2025</p>
+                        </div>
+                        <div class="application-status approved">Approved</div>
+                    </div>
+                    <!-- Application item 2 -->
+                    <div class="application-item">
+                        <div class="application-info">
+                            <h4>Marketing Intern - Creative Agency</h4>
+                            <p>Applied on: September 22, 2025</p>
+                        </div>
+                        <div class="application-status pending">Under Review</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>

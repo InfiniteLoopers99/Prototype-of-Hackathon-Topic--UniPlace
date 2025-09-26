@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - UniPlace</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation bar -->
+    <nav class="navigation-bar">
+        <div class="nav-container">
+            <div class="logo-text">UniPlace</div>
+            <div class="menu-buttons">
+                <button class="nav-button" onclick="goToHome()">Home</button>
+                <button class="nav-button">Users</button>
+                <button class="nav-button">Settings</button>
+                <button class="logout-btn" onclick="goToHome()">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Admin dashboard main content -->
+    <section class="dashboard-content">
+        <div class="dashboard-container">
+            <!-- Welcome message for admin -->
+            <div class="welcome-section">
+                <h1 class="dashboard-title">Welcome, Admin!</h1>
+                <p class="dashboard-subtitle">Manage the entire UniPlace system</p>
+            </div>
+
+            <!-- System overview section -->
+            <div class="stats-section">
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <h3 class="stat-number">150</h3>
+                        <p class="stat-label">Total Students</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number">25</h3>
+                        <p class="stat-label">Active Mentors</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number">50</h3>
+                        <p class="stat-label">Companies</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number">200</h3>
+                        <p class="stat-label">Total Applications</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- User management section -->
+            <div class="feature-section">
+                <h2 class="section-title">User Management</h2>
+                <div class="user-actions">
+                    <button class="action-btn" onclick="manageStudents()">Manage Students</button>
+                    <button class="action-btn" onclick="manageMentors()">Manage Mentors</button>
+                    <button class="action-btn" onclick="manageCompanies()">Manage Companies</button>
+                </div>
+            </div>
+
+            <!-- System reports section -->
+            <div class="feature-section">
+                <h2 class="section-title">System Reports</h2>
+                <div class="reports-grid">
+                    <div class="report-card">
+                        <h3 class="report-title">Student Placement Report</h3>
+                        <p class="report-description">View detailed placement statistics</p>
+                        <button class="view-report-btn" onclick="viewReport()">View Report</button>
+                    </div>
+                    <div class="report-card">
+                        <h3 class="report-title">Company Engagement Report</h3>
+                        <p class="report-description">Track company participation</p>
+                        <button class="view-report-btn" onclick="viewReport()">View Report</button>
+                    </div>
+                    <div class="report-card">
+                        <h3 class="report-title">Application Trends Report</h3>
+                        <p class="report-description">Analyze application patterns</p>
+                        <button class="view-report-btn" onclick="viewReport()">View Report</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent activities section -->
+            <div class="feature-section">
+                <h2 class="section-title">Recent System Activities</h2>
+                <div class="activity-list">
+                    <div class="activity-item">
+                        <div class="activity-info">
+                            <h4>New student registered: Rahul Sharma</h4>
+                            <p>2 hours ago</p>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-info">
+                            <h4>New company added: Tech Solutions Ltd</h4>
+                            <p>1 day ago</p>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-info">
+                            <h4>Mentor approved application: Priya Singh</h4>
+                            <p>2 days ago</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>

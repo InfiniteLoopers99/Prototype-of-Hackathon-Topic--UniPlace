@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Cell Dashboard - UniPlace</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation bar -->
+    <nav class="navigation-bar">
+        <div class="nav-container">
+            <div class="logo-text">UniPlace</div>
+            <div class="menu-buttons">
+                <button class="nav-button" onclick="goToHome()">Home</button>
+                <button class="nav-button">Internships</button>
+                <button class="nav-button">Reports</button>
+                <button class="logout-btn" onclick="goToHome()">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Placement dashboard main content -->
+    <section class="dashboard-content">
+        <div class="dashboard-container">
+            <!-- Welcome message for placement cell -->
+            <div class="welcome-section">
+                <h1 class="dashboard-title">Welcome, Placement Cell!</h1>
+                <p class="dashboard-subtitle">Manage internships and track student placements</p>
+            </div>
+
+            <!-- Statistics section -->
+            <div class="stats-section">
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <h3 class="stat-number">150</h3>
+                        <p class="stat-label">Total Students</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number">45</h3>
+                        <p class="stat-label">Placed Students</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number">25</h3>
+                        <p class="stat-label">Active Internships</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number">12</h3>
+                        <p class="stat-label">Pending Applications</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Add new internship section -->
+            <div class="feature-section">
+                <h2 class="section-title">Add New Internship</h2>
+                <form class="internship-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Job Title</label>
+                            <input type="text" class="form-input" placeholder="e.g. Software Developer Intern">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Company Name</label>
+                            <input type="text" class="form-input" placeholder="e.g. Tech Solutions Ltd">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Duration</label>
+                            <input type="text" class="form-input" placeholder="e.g. 3 months">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Stipend</label>
+                            <input type="text" class="form-input" placeholder="e.g. ₹15,000/month">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Required Skills</label>
+                        <input type="text" class="form-input" placeholder="e.g. Java, Spring Boot, MySQL">
+                    </div>
+                    <button type="button" class="add-internship-btn" onclick="addInternship()">Add Internship</button>
+                </form>
+            </div>
+
+            <!-- All applications section -->
+            <div class="feature-section">
+                <h2 class="section-title">All Applications</h2>
+                <div class="applications-table">
+                    <div class="table-header">
+                        <div class="header-item">Student Name</div>
+                        <div class="header-item">Internship</div>
+                        <div class="header-item">Status</div>
+                        <div class="header-item">Applied Date</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-item">Rahul Sharma</div>
+                        <div class="table-item">Software Developer</div>
+                        <div class="table-item status-pending">Pending</div>
+                        <div class="table-item">Sep 20, 2025</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-item">Priya Singh</div>
+                        <div class="table-item">Data Analyst</div>
+                        <div class="table-item status-approved">Approved</div>
+                        <div class="table-item">Sep 18, 2025</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-item">Sneha Patel</div>
+                        <div class="table-item">Marketing Intern</div>
+                        <div class="table-item status-pending">Pending</div>
+                        <div class="table-item">Sep 21, 2025</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>

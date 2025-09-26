@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentor Dashboard - UniPlace</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation bar -->
+    <nav class="navigation-bar">
+        <div class="nav-container">
+            <div class="logo-text">UniPlace</div>
+            <div class="menu-buttons">
+                <button class="nav-button" onclick="goToHome()">Home</button>
+                <button class="nav-button">Students</button>
+                <button class="nav-button">Approvals</button>
+                <button class="logout-btn" onclick="goToHome()">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mentor dashboard main content -->
+    <section class="dashboard-content">
+        <div class="dashboard-container">
+            <!-- Welcome message for mentor -->
+            <div class="welcome-section">
+                <h1 class="dashboard-title">Welcome, Mentor!</h1>
+                <p class="dashboard-subtitle">Review and approve student internship applications</p>
+            </div>
+
+            <!-- Pending approvals section -->
+            <div class="feature-section">
+                <h2 class="section-title">Pending Approvals</h2>
+                <div class="approval-list">
+                    <!-- Approval item 1 -->
+                    <div class="approval-item">
+                        <div class="student-info">
+                            <h3 class="student-name">Rahul Sharma</h3>
+                            <p class="student-course">B.Tech Computer Science - 6th Semester</p>
+                            <p class="internship-applied">Applied for: Software Developer Intern at Tech Solutions</p>
+                            <p class="application-date">Applied on: September 20, 2025</p>
+                        </div>
+                        <div class="approval-actions">
+                            <button class="approve-btn" onclick="approveApplication()">Approve</button>
+                            <button class="reject-btn" onclick="rejectApplication()">Reject</button>
+                        </div>
+                    </div>
+                    <!-- Approval item 2 -->
+                    <div class="approval-item">
+                        <div class="student-info">
+                            <h3 class="student-name">Sneha Patel</h3>
+                            <p class="student-course">B.Tech Information Technology - 6th Semester</p>
+                            <p class="internship-applied">Applied for: Data Analyst Intern at Analytics Pro</p>
+                            <p class="application-date">Applied on: September 21, 2025</p>
+                        </div>
+                        <div class="approval-actions">
+                            <button class="approve-btn" onclick="approveApplication()">Approve</button>
+                            <button class="reject-btn" onclick="rejectApplication()">Reject</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Approved applications section -->
+            <div class="feature-section">
+                <h2 class="section-title">Recently Approved</h2>
+                <div class="approved-list">
+                    <!-- Approved item 1 -->
+                    <div class="approved-item">
+                        <div class="approved-info">
+                            <h4>Priya Singh - Data Analyst Intern</h4>
+                            <p>Approved on: September 18, 2025</p>
+                            <p>Company: Analytics Pro</p>
+                        </div>
+                        <div class="approved-status">✓ Approved</div>
+                    </div>
+                    <!-- Approved item 2 -->
+                    <div class="approved-item">
+                        <div class="approved-info">
+                            <h4>Amit Kumar - Marketing Intern</h4>
+                            <p>Approved on: September 15, 2025</p>
+                            <p>Company: Creative Agency</p>
+                        </div>
+                        <div class="approved-status">✓ Approved</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>

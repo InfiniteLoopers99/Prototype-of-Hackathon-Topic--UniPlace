@@ -1,0 +1,710 @@
+/* This is the main stylesheet for UniPlace website */
+/* All colors are written directly without variables for beginners */
+
+/* Basic reset and body styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5efff; /* lightest purple background */
+    color: #333333;
+}
+
+/* Navigation bar styling - same on all pages */
+.navigation-bar {
+    background-color: #a294f9; /* darkest purple */
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo-text {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+}
+
+.menu-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-button {
+    background-color: transparent;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.nav-button:hover {
+    background-color: #cdc1ff; /* medium purple on hover */
+}
+
+.login-button, .logout-btn {
+    background-color: #e5d9f2; /* light purple */
+    color: #333333;
+    border: none;
+    padding: 8px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.login-button:hover, .logout-btn:hover {
+    background-color: white;
+}
+
+/* Homepage content styling */
+.homepage-content {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-section {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 60px auto;
+    padding: 20px;
+}
+
+.main-heading {
+    font-size: 48px;
+    color: #a294f9; /* darkest purple */
+    margin-bottom: 20px;
+}
+
+.main-text {
+    font-size: 20px;
+    color: #666666;
+    margin-bottom: 10px;
+}
+
+.sub-text {
+    font-size: 16px;
+    color: #888888;
+    margin-bottom: 30px;
+}
+
+.get-started-btn {
+    background-color: #a294f9; /* darkest purple */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.get-started-btn:hover {
+    background-color: #cdc1ff; /* medium purple on hover */
+}
+
+/* Key features section styling */
+.key-features-section {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 40px;
+}
+
+.features-title {
+    font-size: 36px;
+    color: #a294f9; /* darkest purple */
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.feature-card {
+    background-color: #f5efff; /* lightest purple background */
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    border: 2px solid #e5d9f2; /* light purple border */
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    border-color: #a294f9; /* darkest purple border on hover */
+}
+
+.feature-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.feature-title {
+    font-size: 20px;
+    color: #a294f9; /* darkest purple */
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.feature-description {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Login modal styling */
+.modal-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5); /* dark overlay */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-box {
+    background-color: white;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.modal-header {
+    background-color: #e5d9f2; /* light purple */
+    padding: 20px;
+    border-radius: 10px 10px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h2 {
+    color: #333333;
+    margin: 0;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666666;
+}
+
+.close-btn:hover {
+    color: #333333;
+}
+
+.modal-content {
+    padding: 20px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.input-label {
+    font-weight: bold;
+    color: #333333;
+}
+
+.input-field {
+    padding: 10px;
+    border: 2px solid #e5d9f2; /* light purple border */
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #a294f9; /* darkest purple on focus */
+}
+
+.submit-btn {
+    background-color: #a294f9; /* darkest purple */
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.submit-btn:hover {
+    background-color: #cdc1ff; /* medium purple on hover */
+}
+
+/* Dashboard content styling - used on all dashboard pages */
+.dashboard-content {
+    padding: 20px;
+}
+
+.dashboard-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.welcome-section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.dashboard-title {
+    font-size: 36px;
+    color: #a294f9; /* darkest purple */
+    margin-bottom: 10px;
+}
+
+.dashboard-subtitle {
+    font-size: 16px;
+    color: #666666;
+}
+
+.feature-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.section-title {
+    font-size: 24px;
+    color: #333333;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e5d9f2; /* light purple border */
+    padding-bottom: 10px;
+}
+
+/* Cards styling for internships */
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.internship-card {
+    border: 2px solid #e5d9f2; /* light purple border */
+    border-radius: 8px;
+    padding: 20px;
+    background-color: #f5efff; /* lightest purple background */
+}
+
+.card-title {
+    font-size: 18px;
+    color: #a294f9; /* darkest purple */
+    margin-bottom: 5px;
+}
+
+.card-company {
+    font-weight: bold;
+    color: #333333;
+    margin-bottom: 10px;
+}
+
+.card-details {
+    color: #666666;
+    margin-bottom: 5px;
+}
+
+.card-skills {
+    color: #666666;
+    margin-bottom: 15px;
+}
+
+.apply-btn {
+    background-color: #cdc1ff; /* medium purple */
+    color: #333333;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.apply-btn:hover {
+    background-color: #a294f9; /* darkest purple on hover */
+    color: white;
+}
+
+/* Application list styling */
+.application-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.application-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border: 1px solid #e5d9f2; /* light purple border */
+    border-radius: 5px;
+    background-color: #f5efff; /* lightest purple background */
+}
+
+.application-info h4 {
+    color: #333333;
+    margin-bottom: 5px;
+}
+
+.application-info p {
+    color: #666666;
+    font-size: 14px;
+}
+
+.application-status {
+    padding: 5px 15px;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.approved {
+    background-color: #4CAF50; /* green */
+    color: white;
+}
+
+.pending {
+    background-color: #FFA726; /* orange */
+    color: white;
+}
+
+/* Approval items for mentor dashboard */
+.approval-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.approval-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border: 2px solid #e5d9f2; /* light purple border */
+    border-radius: 8px;
+    background-color: #f5efff; /* lightest purple background */
+}
+
+.student-info h3 {
+    color: #a294f9; /* darkest purple */
+    margin-bottom: 5px;
+}
+
+.student-info p {
+    color: #666666;
+    margin-bottom: 3px;
+}
+
+.approval-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.approve-btn {
+    background-color: #4CAF50; /* green */
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.approve-btn:hover {
+    background-color: #45a049; /* darker green */
+}
+
+.reject-btn {
+    background-color: #f44336; /* red */
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.reject-btn:hover {
+    background-color: #da190b; /* darker red */
+}
+
+/* Approved items styling */
+.approved-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.approved-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border: 1px solid #4CAF50; /* green border */
+    border-radius: 5px;
+    background-color: #f1f8e9; /* light green background */
+}
+
+.approved-info h4 {
+    color: #333333;
+    margin-bottom: 5px;
+}
+
+.approved-info p {
+    color: #666666;
+    font-size: 14px;
+}
+
+.approved-status {
+    color: #4CAF50; /* green text */
+    font-weight: bold;
+}
+
+/* Statistics cards for placement and admin dashboards */
+.stats-section {
+    margin-bottom: 20px;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.stat-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    border: 2px solid #e5d9f2; /* light purple border */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.stat-number {
+    font-size: 36px;
+    color: #a294f9; /* darkest purple */
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    color: #666666;
+    font-size: 16px;
+}
+
+/* Form styling for placement dashboard */
+.internship-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-label {
+    font-weight: bold;
+    color: #333333;
+}
+
+.form-input {
+    padding: 10px;
+    border: 2px solid #e5d9f2; /* light purple border */
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #a294f9; /* darkest purple on focus */
+}
+
+.add-internship-btn {
+    background-color: #cdc1ff; /* medium purple */
+    color: #333333;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    width: fit-content;
+}
+
+.add-internship-btn:hover {
+    background-color: #a294f9; /* darkest purple on hover */
+    color: white;
+}
+
+/* Applications table styling */
+.applications-table {
+    border: 1px solid #e5d9f2; /* light purple border */
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    background-color: #e5d9f2; /* light purple background */
+    padding: 15px;
+    font-weight: bold;
+    color: #333333;
+}
+
+.table-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 15px;
+    border-bottom: 1px solid #e5d9f2; /* light purple border */
+    background-color: white;
+}
+
+.table-row:hover {
+    background-color: #f5efff; /* lightest purple on hover */
+}
+
+.table-item {
+    color: #333333;
+}
+
+.status-pending {
+    color: #FFA726; /* orange */
+    font-weight: bold;
+}
+
+.status-approved {
+    color: #4CAF50; /* green */
+    font-weight: bold;
+}
+
+/* Admin dashboard specific styling */
+.user-actions {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.action-btn {
+    background-color: #cdc1ff; /* medium purple */
+    color: #333333;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.action-btn:hover {
+    background-color: #a294f9; /* darkest purple on hover */
+    color: white;
+}
+
+.reports-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.report-card {
+    border: 2px solid #e5d9f2; /* light purple border */
+    border-radius: 8px;
+    padding: 20px;
+    background-color: #f5efff; /* lightest purple background */
+    text-align: center;
+}
+
+.report-title {
+    color: #a294f9; /* darkest purple */
+    margin-bottom: 10px;
+}
+
+.report-description {
+    color: #666666;
+    margin-bottom: 15px;
+}
+
+.view-report-btn {
+    background-color: #cdc1ff; /* medium purple */
+    color: #333333;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.view-report-btn:hover {
+    background-color: #a294f9; /* darkest purple on hover */
+    color: white;
+}
+
+.activity-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.activity-item {
+    padding: 15px;
+    border: 1px solid #e5d9f2; /* light purple border */
+    border-radius: 5px;
+    background-color: white;
+}
+
+.activity-info h4 {
+    color: #333333;
+    margin-bottom: 5px;
+}
+
+.activity-info p {
+    color: #666666;
+    font-size: 14px;
+}
